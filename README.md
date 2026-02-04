@@ -18,6 +18,8 @@ When invoked, the API downloads the specified file layers stored in an AWS S3 bu
 ```
 # AWS
 AWS_BUCKET=
+AWS_REGION=
+AWS_ENDPOINT=
 AWS_CLIENT=
 AWS_SECRET=
 
@@ -42,7 +44,7 @@ S3_FILES
 ```
 
 # Usage
-
+- API endpoint: https://file-layer.digile.com
 - Send a POST request to the API endpoint with the following parameters:
   - `op`: The operation to perform (value: `download`).
   - `fileType`: The type of file layer to upload (SHP, KML, AIC).
